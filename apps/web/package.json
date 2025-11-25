@@ -1,0 +1,10 @@
+{
+  "name": "web",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@repo/ui": "workspace:",
+    "tailwindcss": "4.1.10"
+  }
+}
